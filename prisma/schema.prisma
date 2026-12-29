@@ -1,0 +1,241 @@
+// Prisma Schema for HARTITUDEH TECH SOLUTIONS (PostgreSQL Production Blueprint)
+// Matches Section 10 of the Website Development Specification
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum PublishStatus {
+  DRAFT
+  PUBLISHED
+  SCHEDULED
+  ARCHIVED
+}
+
+enum AdminRole {
+  OWNER
+  ADMIN
+  EDITOR
+}
+
+enum EnquiryStatus {
+  NEW
+  IN_REVIEW
+  RESPONDED
+  CLOSED
+  ARCHIVED
+}
+
+enum EnquiryType {
+  CONTACT
+  QUOTE
+}
+
+model ServiceCategory {
+  id        String    @id @default(cuid())
+  name      String
+  slug      String    @unique
+  summary   String
+  image     String
+  iconKey   String
+  sortOrder Int       @default(0)
+  published Boolean   @default(true)
+  services  Service[]
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+}
+
+model Service {
+  id              String          @id @default(cuid())
+  categoryId      String
+  category        ServiceCategory @relation(fields: [categoryId], references: [id])
+  title           String
+  slug            String          @unique
+  shortTitle      String
+  tagline         String
+  intro           String
+  customerProblem String
+  content         String
+  capabilities    Json
+  deliverables    Json
+  exclusions      Json
+  process         Json
+  faqs            Json
+  primaryCtaLabel String
+  quoteServiceKey String
+  heroImage       String
+  iconKey         String
+  sortOrder       Int             @default(0)
+  seo             Json
+  status          PublishStatus   @default(PUBLISHED)
+  createdAt       DateTime        @default(now())
+  updatedAt       DateTime        @updatedAt
+}
+
+model Project {
+  id                  String        @id @default(cuid())
+  title               String
+  slug                String        @unique
+  category            String
+  serviceSlug         String
+  clientLabel         String
+  isSamplePlaceholder Boolean       @default(true)
+  summary             String
+  context             String
+  challenge           String
+  approach            String
+  deliverables        Json
+  outcomes            Json
+  coverImage          String
+  media               Json
+  featured            Boolean       @default(false)
+  sortOrder           Int           @default(0)
+  status              PublishStatus @default(PUBLISHED)
+  createdAt           DateTime      @default(now())
+  updatedAt           DateTime      @updatedAt
+}
+
+model Course {
+  id            String          @id @default(cuid())
+  title         String
+  slug          String          @unique
+  summary       String
+  description   String
+  level         String
+  duration      String
+  format        String
+  deliveryMode  String
+  prerequisites String
+  intake        String
+  fee           String
+  feeApproved   Boolean         @default(false)
+  requiredTools Json
+  outcomes      Json
+  curriculum    Json
+  faqs          Json
+  coverImage    String
+  featured      Boolean         @default(false)
+  sortOrder     Int             @default(0)
+  status        PublishStatus   @default(PUBLISHED)
+  enquiries     CourseEnquiry[]
+  createdAt     DateTime        @default(now())
+  updatedAt     DateTime        @updatedAt
+}
+
+model CourseEnquiry {
+  id              String        @id @default(cuid())
+  courseId        String
+  course          Course        @relation(fields: [courseId], references: [id])
+  courseTitle     String
+  name            String
+  email           String
+  phone           String
+  preferredMode   String
+  experienceLevel String
+  message         String
+  consent         Boolean
+  source          String
+  status          EnquiryStatus @default(NEW)
+  internalNotes   String        @default("")
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+}
+
+model ContactEnquiry {
+  id               String        @id @default(cuid())
+  type             EnquiryType   @default(CONTACT)
+  name             String
+  email            String
+  phone            String
+  organization     String?
+  subject          String
+  service          String?
+  budgetRange      String?
+  timeline         String?
+  preferredContact String?
+  attachmentName   String?
+  attachmentSize   Int?
+  attachmentType   String?
+  message          String
+  source           String
+  consent          Boolean
+  status           EnquiryStatus @default(NEW)
+  internalNotes    String        @default("")
+  createdAt        DateTime      @default(now())
+  updatedAt        DateTime      @updatedAt
+}
+
+model Article {
+  id          String        @id @default(cuid())
+  title       String
+  slug        String        @unique
+  excerpt     String
+  body        Json
+  category    String
+  author      String
+  authorRole  String
+  readTime    String
+  coverImage  String
+  seo         Json
+  status      PublishStatus @default(PUBLISHED)
+  publishedAt DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+}
+
+model Testimonial {
+  id                  String        @id @default(cuid())
+  customerName        String
+  roleCompany         String
+  quote               String
+  serviceContext      String
+  image               String?
+  permissionConfirmed Boolean       @default(false)
+  isPlaceholder       Boolean       @default(true)
+  status              PublishStatus @default(DRAFT)
+  createdAt           DateTime      @default(now())
+}
+
+model AdminUser {
+  id           String    @id @default(cuid())
+  name         String
+  email        String    @unique
+  passwordHash String
+  role         AdminRole @default(EDITOR)
+  active       Boolean   @default(true)
+  createdAt    DateTime  @default(now())
+  lastLogin    DateTime?
+}
+
+model AuditLog {
+  id         String    @id @default(cuid())
+  actorId    String
+  actorEmail String
+  actorRole  AdminRole
+  action     String
+  entity     String
+  entityId   String
+  summary    String
+  createdAt  DateTime  @default(now())
+}
+
+model SiteSettings {
+  id                    String   @id @default("default")
+  companyName           String
+  tagline               String
+  address               String
+  mapDirectionsUrl      String
+  primaryPhone          String
+  secondaryPhone        String
+  whatsappNumber        String
+  email                 String
+  notificationRecipient String
+  businessHours         String
+  footerSummary         String
+  socials               Json
+  updatedAt             DateTime @updatedAt
+}
