@@ -1,4 +1,4 @@
-# HARTITUDEH TECH SOLUTIONS — Official Website & CMS
+# HARTITUDEH TECH SOLUTIONS
 
 **Tagline:** Bringing Imaginations to Life.  
 **Location:** Ikota Villa Estate, Behind Mega Chicken, Ajah, Lagos, Nigeria.
