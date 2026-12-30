@@ -158,6 +158,17 @@ export const SERVICE_CATEGORIES_DATA: ServiceCategory[] = [
     sortOrder: 14,
     published: true,
   },
+  {
+    id: 'cat-printing',
+    name: 'Printing & Publishing',
+    slug: 'printing',
+    summary:
+      'All kinds of **document & commercial printing**, **banners, roll-up stands, flyers, business cards, brochures & packaging**—with **doorstep delivery around Ikota, Lagos**.',
+    image: '/images/service-printing.jpg',
+    iconKey: 'print',
+    sortOrder: 15,
+    published: true,
+  },
 ];
 
 const RAW_SERVICES_DATA: Service[] = [
@@ -1000,6 +1011,63 @@ const RAW_SERVICES_DATA: Service[] = [
     seo: {
       metaTitle: 'E-commerce Stores, Payment Gateways & Business Automation',
       metaDescription: 'Online store development, payment gateway integration, inventory & order automation, and booking/reservation systems.',
+    },
+    status: 'PUBLISHED',
+    updatedAt: now,
+  },
+  {
+    id: 'svc-printing',
+    categoryId: 'cat-printing',
+    title: 'Printing & Publishing',
+    slug: 'printing',
+    shortTitle: 'Printing & Publishing',
+    tagline:
+      'All kinds of **document, banner, roll-up & commercial printing**—with **fast doorstep delivery around Ikota, Lagos**.',
+    intro:
+      'We print **all kinds of documents, flex banners, roll-up banner stands, flyers, posters, business cards, brochures, company profiles, invitations, stickers, branded stationery**, and **packaging**—with **convenient doorstep delivery for customers around Ikota, Ajah, and Lekki, Lagos**.',
+    customerProblem:
+      'Blurry prints, washed-out colours, missed event deadlines, and the hassle of commuting in Lagos traffic just to pick up printed documents or banners waste valuable time and hurt your **brand impression**.',
+    content:
+      'At **HARTITUDEH TECH SOLUTIONS**, we combine sharp **prepress design expertise** with dependable **digital, document, and large-format printing**. Whether you need urgent **office documents bound**, **roll-up banners for an event**, or bulk **corporate marketing prints**, simply send your files online and enjoy **reliable doorstep delivery around Ikota, Lagos**.',
+    capabilities: [
+      'Document Printing (Colour & Black/White)',
+      'Photocopy, Lamination & Spiral/Thermal Binding',
+      'Large-Format Banners & Flex Prints',
+      'Roll-Up Banners & Retractable Stands',
+      'Flyers, Handbills & Event Posters',
+      'Business Cards & Executive Stationery',
+      'Brochures, Catalogues & Company Profiles',
+      'Event Programmes, Invitations & Church Prints',
+      'Branded Invoices, Receipts & Letterheads',
+      'Stickers, Product Labels & Custom Packaging',
+      'Branded Souvenirs & Promotional Materials',
+      'Doorstep Delivery Around Ikota & Ajah, Lagos',
+    ],
+    deliverables: [
+      'Prepress artwork verification (resolution, CMYK colours, margins, and bleed)',
+      'Sharp, quality-inspected finished documents, banners, or print collateral',
+      'Durable aluminium stand & carry bag included for Roll-Up Banner orders',
+      'Fast doorstep delivery across Ikota, Ajah & nearby Lagos areas—or studio pickup',
+    ],
+    exclusions: [
+      'Custom artwork design is scoped transparently under Graphics Design & Branding if print-ready files are not supplied.',
+      'Delivery outside our Ikota / Ajah local zone is coordinated at standard dispatch rates confirmed upfront.',
+    ],
+    process: [
+      { stepNumber: 1, title: 'Send Files & Specs', description: 'Share your **documents or artwork** via Quote form or WhatsApp with size, finish & quantity.' },
+      { stepNumber: 2, title: 'Prepress & Proofing', description: 'We check **resolution, colour profile, and bleeds** so nothing prints blurry or cropped.' },
+      { stepNumber: 3, title: 'Print & Finishing', description: 'Execute crisp **document, commercial, or large-format printing**, lamination, binding, or stand assembly.' },
+      { stepNumber: 4, title: 'Ikota Doorstep Delivery', description: 'Quality-check every piece and **deliver right to your doorstep around Ikota, Lagos**.' },
+    ],
+    faqs: [],
+    primaryCtaLabel: 'Request Printing Quote',
+    quoteServiceKey: 'Printing & Publishing',
+    heroImage: '/images/service-printing.jpg',
+    iconKey: 'print',
+    sortOrder: 15,
+    seo: {
+      metaTitle: 'Printing Services in Ikota, Ajah, Lagos — Documents, Banners & Roll-Ups',
+      metaDescription: 'All kinds of printing in Ikota, Lagos: documents, binding, flex banners, roll-up banners, flyers, business cards, brochures & doorstep delivery.',
     },
     status: 'PUBLISHED',
     updatedAt: now,

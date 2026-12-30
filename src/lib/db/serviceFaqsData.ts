@@ -746,4 +746,57 @@ export const SERVICE_FAQS: Record<string, FAQItem[]> = {
         'Yes. We run **end-to-end test and live checkout verification** and walk your team through managing orders, refunds, and inventory before launch.',
     },
   ],
+
+  printing: [
+    {
+      question: 'What types of printing services does Hartitudeh Tech Solutions render?',
+      answer:
+        'We print **all kinds of commercial and everyday jobs**—including **document printing & binding**, **flex & large-format banners**, **roll-up banner stands**, **flyers, posters, business cards, brochures, company profiles, invitations, branded stationery, stickers**, and **custom packaging**.',
+    },
+    {
+      question: 'Do you offer doorstep delivery around Ikota, Lagos?',
+      answer:
+        'Yes! We provide **fast, convenient doorstep delivery** for customers around **Ikota Villa Estate, Ikota, Ajah, VGC, Chevron, and Lekki**, so you can send your files online via WhatsApp or email and receive finished prints right at your home or office.',
+    },
+    {
+      question: 'Can I send my document or artwork on WhatsApp for quick printing and delivery?',
+      answer:
+        'Absolutely. Simply send your **PDF, Word document, or print-ready artwork** via our **WhatsApp or Quote form**, confirm quantity and finishing, and we will print and deliver straight to your doorstep around Ikota/Ajah.',
+    },
+    {
+      question: 'Do you print and assemble Roll-Up Banners and outdoor Flex Banners?',
+      answer:
+        'Yes. We print crisp **high-resolution roll-up banners** (complete with durable aluminium retractable stands and carry bags) as well as **weather-resistant outdoor flex banners, backdrops, and signage**.',
+    },
+    {
+      question: 'Can you design my flyer, banner, or business card before printing?',
+      answer:
+        'Yes! Because our **Graphics Design & Branding** and **Printing** teams work together under one roof, we can handle **custom artwork design, prepress proofing, and commercial printing** seamlessly.',
+    },
+    {
+      question: 'Do you handle everyday document printing, photocopying, and spiral/thermal binding?',
+      answer:
+        'Yes. Whether you need **sharp colour or black-and-white documents**, project reports, proposals, school materials, **lamination, or spiral/comb/thermal binding**, we deliver clean, crisp results.',
+    },
+    {
+      question: 'What file formats give the sharpest print quality?',
+      answer:
+        'For best results, send **high-resolution PDF (300 DPI, CMYK)**, CorelDRAW, Illustrator, or sharp PNG/JPG files. Our prepress team always inspects **resolution, margins, and bleeds** before printing.',
+    },
+    {
+      question: 'How fast is turnaround for documents, flyers, and roll-up banners?',
+      answer:
+        '**Everyday documents and urgent prints** can often be completed **same-day**, while bulk **flyers, business cards, roll-up banners, and brochures** typically deliver within **24–72 hours** depending on quantity and finish.',
+    },
+    {
+      question: 'Do you print bulk event programmes, church flyers, and corporate stationery?',
+      answer:
+        'Yes. We support **churches, schools, SMEs, and corporate events** with volume discounts on **invitations, event programmes, branded receipts/invoices, letterheads, brochures, and branded souvenirs**.',
+    },
+    {
+      question: 'How do I request a printing quote and arrange Ikota doorstep delivery?',
+      answer:
+        'Click **Request Printing Quote** or chat with us on **WhatsApp** with your **item type, size, quantity, preferred finish (matte/gloss)**, and your delivery address around Ikota/Ajah for a prompt quote.',
+    },
+  ],
 };

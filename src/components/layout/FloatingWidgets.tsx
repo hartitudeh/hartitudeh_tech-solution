@@ -211,11 +211,14 @@ function buildSmartReply(input: string, settings: SiteSettings): string {
   if (q.includes('cyber') || q.includes('security') || q.includes('network') || q.includes('cctv') || q.includes('cloud') || q.includes('devops')) {
     return 'We deliver Cybersecurity & Auditing, Malware Removal, Office Networking, Servers, CCTV & Access Control, and AWS/Azure/Google Cloud & Docker DevOps infrastructure.';
   }
+  if (q.includes('print') || q.includes('banner') || q.includes('roll-up') || q.includes('rollup') || q.includes('document') || q.includes('ikota') || q.includes('deliver')) {
+    return 'Yes! We print all kinds of documents, colour/B&W prints, spiral/thermal binding, flex banners, roll-up banner stands, flyers, business cards, brochures & packaging — with convenient doorstep delivery around Ikota, Ajah & Lekki, Lagos!';
+  }
   if (q.includes('data') || q.includes('analytics') || q.includes('marketing') || q.includes('seo') || q.includes('ecommerce') || q.includes('store')) {
-    return 'Yes! Our 14 service divisions include Digital Marketing & SEO, Data Management & BI Analytics, and E-commerce Stores & Payment Gateway Automation.';
+    return 'Yes! Our 15 service divisions include Digital Marketing & SEO, Data Management & BI Analytics, E-commerce Stores & Payment Gateways, and Commercial & Document Printing.';
   }
   if (q.includes('service') || q.includes('offer') || q.includes('web') || q.includes('software') || q.includes('mobile') || q.includes('brand') || q.includes('video')) {
-    return 'We render 14 full technology divisions: Web & Software Development, Mobile Apps, Graphics & Branding, Digital Marketing, AI & Automation, Cybersecurity, Networking & CCTV, Computer Training, Cloud & DevOps, IT Consultancy, Data Analytics, Video Production, and E-commerce Tech.';
+    return 'We render 15 full divisions: Web & Software Development, Mobile Apps, Graphics & Branding, Digital Marketing, AI & Automation, Cybersecurity, Networking & CCTV, Computer Training, Cloud & DevOps, IT Consultancy, Data Analytics, Video Production, E-commerce Tech, and Printing & Publishing (with Ikota doorstep delivery).';
   }
   return 'Thanks for reaching out! Ask me about our services, pricing & quotes, project timelines, Tech Academy courses, or contact details — or click WhatsApp below to speak directly with our team.';
 }

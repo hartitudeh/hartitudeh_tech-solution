@@ -1135,7 +1135,7 @@ const LANDING_FAQS = [
   {
     question: 'What services does Hartitudeh Tech Solutions offer?',
     answer:
-      'We deliver **14 specialized technology divisions**—including **Web & Software Development**, **Mobile Apps**, **Graphics & Branding**, **Digital Marketing**, **AI & Automation**, **Cybersecurity**, **Networking & CCTV**, **ICT Training**, **Cloud & DevOps**, **IT Consultancy**, **Data Analytics**, **Video Production**, and **E-commerce Technology**.',
+      'We deliver **15 specialized technology & creative divisions**—including **Web & Software Development**, **Mobile Apps**, **Graphics & Branding**, **All-Purpose Printing & Publishing (documents, banners, roll-ups & Ikota doorstep delivery)**, **Digital Marketing**, **AI & Automation**, **Cybersecurity**, **Networking & CCTV**, **ICT Training**, **Cloud & DevOps**, **IT Consultancy**, **Data Analytics**, **Video Production**, and **E-commerce Technology**.',
   },
   {
     question: 'How long does it take to complete a project?',
@@ -1329,8 +1329,8 @@ export function HomePageClient({
                 <FiLayers size={19} aria-hidden="true" />
               </span>
               <div>
-                <strong>14 Specialized Tech Divisions</strong>
-                <small>Web, software, AI, cloud, security &amp; more</small>
+                <strong>15 Specialized Divisions</strong>
+                <small>Tech, design, AI, security &amp; printing</small>
               </div>
             </TrustItem>
             <TrustItem>

@@ -711,7 +711,7 @@ export function AboutPageClient({ settings }: { settings: SiteSettings }) {
             </StatTile>
             <StatTile>
               <FiLayers size={20} aria-hidden="true" />
-              <strong>14</strong>
+              <strong>15</strong>
               <span>Specialized Tech Divisions</span>
             </StatTile>
             <StatTile>
@@ -985,7 +985,7 @@ export function AboutPageClient({ settings }: { settings: SiteSettings }) {
                 </li>
                 <li>
                   <FiCheckCircle size={16} aria-hidden="true" />
-                  <span>E-commerce Systems, Payment Gateways &amp; IT Support</span>
+                  <span>All-Purpose Printing (Documents, Banners, Roll-Ups &amp; Ikota Delivery)</span>
                 </li>
                 <li>
                   <FiCheckCircle size={16} aria-hidden="true" />

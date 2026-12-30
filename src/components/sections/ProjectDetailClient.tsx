@@ -259,7 +259,7 @@ export function ProjectDetailClient({
                     : project.category === 'Video'
                     ? 'Video Production & Multimedia'
                     : project.category === 'Print'
-                    ? 'Graphics Design & Branding'
+                    ? 'Printing & Publishing'
                     : 'IT Consultancy & Support'
                 )}`}
                 style={{ width: '100%' }}

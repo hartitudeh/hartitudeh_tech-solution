@@ -154,8 +154,9 @@ const SERVICE_GROUPS: Record<string, string[]> = {
     'mobile-app-development',
     'ecommerce-business-tech',
   ],
-  'Design, Video & Marketing': [
+  'Design, Print, Video & Marketing': [
     'graphics-branding',
+    'printing',
     'video-editing',
     'digital-marketing',
   ],
@@ -214,7 +215,7 @@ export function ServicesDirectoryClient({
           </PageHeroTitle>
           <PageHeroSubtitle>
             From <strong>web, software &amp; mobile engineering</strong> to{' '}
-            <strong>AI automation, cybersecurity, cloud DevOps, networking, data analytics, digital marketing, video production</strong>, and{' '}
+            <strong>AI automation, cybersecurity, cloud DevOps, networking, data analytics, digital marketing, video production, commercial &amp; document printing (with Ikota doorstep delivery)</strong>, and{' '}
             <strong>ICT training</strong>—every solution is scoped transparently around your goals.
           </PageHeroSubtitle>
         </Container>
@@ -241,7 +242,7 @@ export function ServicesDirectoryClient({
             <div style={{ width: '100%', maxWidth: 340 }}>
               <TextField
                 size="small"
-                placeholder="Search any service (e.g. POS, AI, CCTV, SEO)..."
+                placeholder="Search any service (e.g. Printing, Roll-Up, POS, AI, CCTV)..."
                 aria-label="Search services and capabilities"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
